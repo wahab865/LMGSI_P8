@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<biblioteca>
+    
+    <libro disponible="sí">
+        <isbn>978-84-233-5033-4</isbn>
+        <titulo>La plaça del Diamant</titulo>
+        <autor>Mercè Rodoreda</autor>
+        <any>1962</any>
+        <genere>Novel·la</genere>
+        <preu moneda="EUR">12.50</preu>
+    </libro>
+
+    <libro disponible="no">
+        <isbn>978-84-662-1830-2</isbn>
+        <titulo>Tirant lo Blanc</titulo>
+        <autor>Joanot Martorell, Martí Joan de Galba</autor>
+        <any>1490</any>
+        <genere>Cavalleresca</genere>
+        <preu moneda="EUR">15.00</preu>
+    </libro>
+
+    <libro disponible="sí">
+        <isbn>978-84-9759-123-4</isbn>
+        <titulo>Mecanoscrit del segon origen</titulo>
+        <autor>Manuel de Pedrolo</autor>
+        <any>1974</any>
+        <genere>Ciència-ficció</genere>
+        <preu moneda="EUR">10.90</preu>
+    </libro>
+
+</biblioteca>
